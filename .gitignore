@@ -1,0 +1,14 @@
+__pycache__/
+*.so
+_*.cpp
+*.npz
+*.zip
+*.pdf
+*.tex
+*.docx
+*.bib
+*.csv
+*.json
+results/
+benchmark/data/
+.venv/
