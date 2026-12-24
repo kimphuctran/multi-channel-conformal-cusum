@@ -1,5 +1,7 @@
 # Fixed multi-channel conformal residual CUSUM
 
+**English** · [Français](README.fr.md) · [Nederlands](README.nl.md) · [Tiếng Việt](README.vi.md)
+
 Kim Phuc Tran · **Under revision**
 
 Research code for *A Fixed Multi-Channel Conformal Residual Cumulative Sum Chart for Robust Monitoring of Machine-Learning Residuals*.
